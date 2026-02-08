@@ -2,6 +2,15 @@ public class Hello_World
 {
     public static void main(String[] args)
     {
-        System.out.println("Hello World!");
+        int favNum;
+        int doubleFun;
+        double salary = 25000.50;
+        String name = "Charlie";
+
+        System.out.println("Hello " + name + "!"); //Output
+        favNum = 5;
+        doubleFun = favNum * 2;
+        System.out.println("Your fav num doubled is " + doubleFun); //Output
+        System.out.println("Your salary is " + salary); //Output
     } //return of main()
 } //End class
